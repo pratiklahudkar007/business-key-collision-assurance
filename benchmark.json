@@ -1,0 +1,232 @@
+{
+  "seeds": 30,
+  "cases_per_scenario_seed": 144,
+  "total_cases": 38880,
+  "scenarios": [
+    {
+      "scenario": "ordinary",
+      "methods": {
+        "raw_scoped": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 1440,
+          "wrong": 2880,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        }
+      }
+    },
+    {
+      "scenario": "numeric_alias",
+      "methods": {
+        "raw_scoped": {
+          "correct": 2160,
+          "wrong": 0,
+          "hold": 2160
+        },
+        "global_first": {
+          "correct": 1440,
+          "wrong": 2880,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        }
+      }
+    },
+    {
+      "scenario": "opaque_collision",
+      "methods": {
+        "raw_scoped": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 1080,
+          "wrong": 3240,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 2160,
+          "wrong": 0,
+          "hold": 2160
+        },
+        "strict": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        }
+      }
+    },
+    {
+      "scenario": "canonical_duplicate",
+      "methods": {
+        "raw_scoped": {
+          "correct": 4140,
+          "wrong": 180,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 1405,
+          "wrong": 2915,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 4140,
+          "wrong": 0,
+          "hold": 180
+        },
+        "strict": {
+          "correct": 4140,
+          "wrong": 0,
+          "hold": 180
+        }
+      }
+    },
+    {
+      "scenario": "missing_scope",
+      "methods": {
+        "raw_scoped": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        },
+        "global_first": {
+          "correct": 1440,
+          "wrong": 2880,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        },
+        "strict": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        }
+      }
+    },
+    {
+      "scenario": "confusable",
+      "methods": {
+        "raw_scoped": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        },
+        "global_first": {
+          "correct": 1440,
+          "wrong": 2880,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        }
+      }
+    },
+    {
+      "scenario": "wrong_key",
+      "methods": {
+        "raw_scoped": {
+          "correct": 2880,
+          "wrong": 1440,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 967,
+          "wrong": 3353,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 2880,
+          "wrong": 1440,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        }
+      }
+    },
+    {
+      "scenario": "shared_wrong",
+      "methods": {
+        "raw_scoped": {
+          "correct": 2880,
+          "wrong": 1440,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 967,
+          "wrong": 3353,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 2880,
+          "wrong": 1440,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 2880,
+          "wrong": 1440,
+          "hold": 0
+        }
+      }
+    },
+    {
+      "scenario": "unknown_witness",
+      "methods": {
+        "raw_scoped": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "global_first": {
+          "correct": 1440,
+          "wrong": 2880,
+          "hold": 0
+        },
+        "scoped_normalized": {
+          "correct": 4320,
+          "wrong": 0,
+          "hold": 0
+        },
+        "strict": {
+          "correct": 2880,
+          "wrong": 0,
+          "hold": 1440
+        }
+      }
+    }
+  ]
+}
